@@ -1,0 +1,4 @@
+/Users/mcaleg2006/RiderProjects/book/book/obj/Debug/net9.0/book.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mcaleg2006/RiderProjects/book/book/obj/Debug/net9.0/book.AssemblyInfoInputs.cache
+/Users/mcaleg2006/RiderProjects/book/book/obj/Debug/net9.0/book.AssemblyInfo.cs
+/Users/mcaleg2006/RiderProjects/book/book/obj/Debug/net9.0/book.csproj.CoreCompileInputs.cache
